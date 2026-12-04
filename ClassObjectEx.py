@@ -139,25 +139,25 @@ product2.display_product()
 product3.display_product()
 
 # Day 17 assessment
-1. What is a class in Python? Explain with an example. (10 marks)
-Answer: A class defines the structure. Like Employee is a class.
-we can define class using "class" keyword as below.
-class Employee:
-    pass
-2. What is an object? How do you create an object from a class? (10 marks)
-Answer: an object represents an individual employee/ entity. we can create an object using class instance.
-employee1 = Employee()
-Here employee1 is an object of class Employee.
-3. What is the purpose of the __init__() constructor? (10 marks)
-Answer: The __init__() constructor initializes an object's attributes when it is created.
-Ex. class Employee:
-        def __init__(self):
-            pass
-4. What is the difference between instance attributes and class attributes? (10 marks)
-Answer: Instance attributes has Different values for each object. It is usually defined in __init__() constructor.
-Class attributes Shared attributes defined at the class level.
-company_name is the class attribute where department is an instance attribute in above Employee code.
-5. What is the purpose of the self keyword in Python? (10 marks)
-Answer: self refers to the current object.
-Ex: self.name = name
-Here self.name is the object's attribute.
+# 1. What is a class in Python? Explain with an example. (10 marks)
+# Answer: A class defines the structure. Like Employee is a class.
+# we can define class using "class" keyword as below.
+# class Employee:
+#     pass
+# 2. What is an object? How do you create an object from a class? (10 marks)
+# Answer: an object represents an individual employee/ entity. we can create an object using class instance.
+# employee1 = Employee()
+# Here employee1 is an object of class Employee.
+# 3. What is the purpose of the __init__() constructor? (10 marks)
+# Answer: The __init__() constructor initializes an object's attributes when it is created.
+# Ex. class Employee:
+#         def __init__(self):
+#             pass
+# 4. What is the difference between instance attributes and class attributes? (10 marks)
+# Answer: Instance attributes has Different values for each object. It is usually defined in __init__() constructor.
+# Class attributes Shared attributes defined at the class level.
+# company_name is the class attribute where department is an instance attribute in above Employee code.
+# 5. What is the purpose of the self keyword in Python? (10 marks)
+# Answer: self refers to the current object.
+# Ex: self.name = name
+# Here self.name is the object's attribute.
