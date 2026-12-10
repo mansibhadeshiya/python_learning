@@ -1,0 +1,42 @@
+[
+    {
+        "employee_id": "EMP101",
+        "employee_name": "Alex",
+        "department": "IT",
+        "experience": 6,
+        "monthly_salary": 80000,
+        "annual_salary": 960000
+    },
+    {
+        "employee_id": "EMP102",
+        "employee_name": "Priya",
+        "department": "HR",
+        "experience": 3,
+        "monthly_salary": 60000,
+        "annual_salary": 720000
+    },
+    {
+        "employee_id": "EMP103",
+        "employee_name": "Rahul",
+        "department": "Finance",
+        "experience": 8,
+        "monthly_salary": 90000,
+        "annual_salary": 1080000
+    },
+    {
+        "employee_id": "EMP104",
+        "employee_name": "Neha",
+        "department": "IT",
+        "experience": 4,
+        "monthly_salary": 75000,
+        "annual_salary": 900000
+    },
+    {
+        "employee_id": "EMP105",
+        "employee_name": "John",
+        "department": "Admin",
+        "experience": 10,
+        "monthly_salary": 100000,
+        "annual_salary": 1200000
+    }
+]

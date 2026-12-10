@@ -1,0 +1,6 @@
+employee_id,employee_name,department,experience,monthly_salary,annual_salary
+EMP101,Alex,IT,6,80000,960000
+EMP102,Priya,HR,3,60000,720000
+EMP103,Rahul,Finance,8,90000,1080000
+EMP104,Neha,IT,4,75000,900000
+EMP105,John,Admin,10,100000,1200000

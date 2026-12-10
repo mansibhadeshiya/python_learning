@@ -1,0 +1,20 @@
+[
+    {
+        "student_id": 101,
+        "name": "Alex",
+        "course": "Python",
+        "marks": 90
+    },
+    {
+        "student_id": 102,
+        "name": "Priya",
+        "course": "SQL",
+        "marks": 85
+    },
+    {
+        "student_id": 103,
+        "name": "John",
+        "course": "PHP",
+        "marks": 95
+    }
+]
