@@ -14,6 +14,10 @@ def about():
         "version":"1.0"
     }
 
+# python -m uvicorn main:app --reload
+# Open Swagger documentation:
+# http://127.0.0.1:8000/docs
+
 # Task 2 – Create employee API
 def is_email_exists(email):
     connection = get_connection()

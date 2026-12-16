@@ -144,55 +144,55 @@ def get_product_more_than_price(amount:int):
                            quantity=record[4]) for record in records]
 
 # Knowledge assessment
-1. What is an API? Explain how a React Native app communicates with a FastAPI backend.
-Ans: API is Application Programming Interface. It allows two applications to communicate with each other.
-Example: Your React Native app sends an HTTP request to a Python backend. The backend processes the request and returns JSON data.
-Mobile App sends HTTP request -> REST API(JSON) -> FastAPI Backend processes requests -> SQLite Database stores employee records.
+# 1. What is an API? Explain how a React Native app communicates with a FastAPI backend.
+# Ans: API is Application Programming Interface. It allows two applications to communicate with each other.
+# Example: Your React Native app sends an HTTP request to a Python backend. The backend processes the request and returns JSON data.
+# Mobile App sends HTTP request -> REST API(JSON) -> FastAPI Backend processes requests -> SQLite Database stores employee records.
 
-2. Explain the difference between GET, POST, PUT, and DELETE with practical examples.
-Ans: Method:Purpose:Example
-GET:Retrieve data:Get all employees
-POST:Create data:Add employee
-PUT:Update data:Update employee
-DELETE:Delete data:Remove employee
-Ex: @app.get("/emploees")
-def get_all_employees():
-    pass
-@app.post("/employees")
-def create_employee(employee_json_obj: models.Employee):
-    pass
-@app.put("/employees/{employee_id}")
-def update_employee(employee_id: int, emp: models.Employee):
-    pass
-@app.delete("/employees/{employee_id}")
-def delete_employee(employee_id: int):
-    pass
+# 2. Explain the difference between GET, POST, PUT, and DELETE with practical examples.
+# Ans: Method:Purpose:Example
+# GET:Retrieve data:Get all employees
+# POST:Create data:Add employee
+# PUT:Update data:Update employee
+# DELETE:Delete data:Remove employee
+# Ex: @app.get("/emploees")
+# def get_all_employees():
+#     pass
+# @app.post("/employees")
+# def create_employee(employee_json_obj: models.Employee):
+#     pass
+# @app.put("/employees/{employee_id}")
+# def update_employee(employee_id: int, emp: models.Employee):
+#     pass
+# @app.delete("/employees/{employee_id}")
+# def delete_employee(employee_id: int):
+#     pass
 
-3. What is FastAPI? Explain its advantages over writing a basic Python HTTP server.
-Ans: FastAPI is a modern Python framework for building APIs.
-Benefits:
-- Fast and lightweight.
-- Automatic API documentation.
-- Built-in request validation with Pydantic.
-- Supports asynchronous programming.
-- Easy integration with SQLite and other databases.
+# 3. What is FastAPI? Explain its advantages over writing a basic Python HTTP server.
+# Ans: FastAPI is a modern Python framework for building APIs.
+# Benefits:
+# - Fast and lightweight.
+# - Automatic API documentation.
+# - Built-in request validation with Pydantic.
+# - Supports asynchronous programming.
+# - Easy integration with SQLite and other databases.
 
-4. What is Pydantic? How does FastAPI validate incoming JSON data?
-Ans: Pydantic validates incoming data. 
-Ex: from pydantic import BaseModel
-class Employee(BaseModel):
-    employee_name: str
-    department: str
-    experience: int
-    monthly_salary: float
-If someone sends a string instead of a valid number for experience, FastAPI/Pydantic validates the request and returns a validation error when it cannot convert the value.
+# 4. What is Pydantic? How does FastAPI validate incoming JSON data?
+# Ans: Pydantic validates incoming data. 
+# Ex: from pydantic import BaseModel
+# class Employee(BaseModel):
+#     employee_name: str
+#     department: str
+#     experience: int
+#     monthly_salary: float
+# If someone sends a string instead of a valid number for experience, FastAPI/Pydantic validates the request and returns a validation error when it cannot convert the value.
     
-5. What is the difference between HTTP status codes 200, 201, 400, 404, and 422? Give examples.
-Ans: Code:Meaning
-200:Successful request
-201:Resource created
-204:Successful, no response body
-400:Bad request
-404:Resource not found
-422:Request validation failed
-500:Internal server error
+# 5. What is the difference between HTTP status codes 200, 201, 400, 404, and 422? Give examples.
+# Ans: Code:Meaning
+# 200:Successful request
+# 201:Resource created
+# 204:Successful, no response body
+# 400:Bad request
+# 404:Resource not found
+# 422:Request validation failed
+# 500:Internal server error

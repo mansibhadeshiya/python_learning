@@ -37,17 +37,17 @@ except requests.exceptions.RequestException as error:
     print("API request failed:", error)
 
 # Day 13 assessment
-Q1. What is a Python module? Give one example. (10 marks)
-Answer: Python module is a python file containing functions, variables. math is a in-build python module example.employee_details.py is also a module which will give employee details.
+# Q1. What is a Python module? Give one example. (10 marks)
+# Answer: Python module is a python file containing functions, variables. math is a in-build python module example.employee_details.py is also a module which will give employee details.
 
-Q2. What is the difference between import math and from math import sqrt? (10 marks)
-Answer: "import math" will import whole math module while "from math import sqrt" will only import method "sqrt" from "math" module.
+# Q2. What is the difference between import math and from math import sqrt? (10 marks)
+# Answer: "import math" will import whole math module while "from math import sqrt" will only import method "sqrt" from "math" module.
 
-Q3. Which command installs an external Python package using pip? (10 marks)
-Answer:pip install package_name
+# Q3. Which command installs an external Python package using pip? (10 marks)
+# Answer:pip install package_name
 
-Q4. What is the purpose of __init__.py inside a Python package? (10 marks)
-Amswer: __init__.py is commonly used to mark and initialize a regular Python package.
+# Q4. What is the purpose of __init__.py inside a Python package? (10 marks)
+# Amswer: __init__.py is commonly used to mark and initialize a regular Python package.
 
-Q5. What is the difference between a module and a package? Give an example. (10 marks)
-Answer: A module contains functions, variables. A package organizes related Python modules into a directory.
+# Q5. What is the difference between a module and a package? Give an example. (10 marks)
+# Answer: A module contains functions, variables. A package organizes related Python modules into a directory.

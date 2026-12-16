@@ -105,30 +105,30 @@ finally:
     print("File access complete")
 
 # Day 16 assessment
-1. What is an exception in Python? Explain with an example. (10 marks)
-Answer: exception is an error that occures while a program is running.
-Ex: ValueError, FileNotFoundError, etc.
-2. What is the difference between try and except? (10 marks)
-Answer: try contains code that might raise an error. except will handle an exception.
-Ex: 
-try:
-    result = 12 / 0
-except ZeroDivisionError:
-    print("cannot divide by 0.")
-3. What is the purpose of finally? Does it execute when an exception occurs? (10 marks)
-Answer: purpose of finally is to execute code at the end of try except. yes, it execute when an exception occurs.
-4. What is the difference between raise and except? (10 marks)
-Answer: raise will raise an error while except will handle the error.
-5. Write a Python program that accepts two numbers and handles ValueError and ZeroDivisionError when performing division. (10 marks)
-Answer:
-num_1 = input("Enter number 1: ").strip()
-num_2 = input("Enter number 2: ").strip()
-try:
-    num_1 = int(num_1)
-    num_2 = int(num_2)
-    result = num_1 / num_2
-    print("Result: ", result)
-except ValueError:
-    print("Error: Enter valid numbers")
-except ZeroDivisionError:
-    print("Error: Cannot divide by zero.")
+# 1. What is an exception in Python? Explain with an example. (10 marks)
+# Answer: exception is an error that occures while a program is running.
+# Ex: ValueError, FileNotFoundError, etc.
+# 2. What is the difference between try and except? (10 marks)
+# Answer: try contains code that might raise an error. except will handle an exception.
+# Ex: 
+# try:
+#     result = 12 / 0
+# except ZeroDivisionError:
+#     print("cannot divide by 0.")
+# 3. What is the purpose of finally? Does it execute when an exception occurs? (10 marks)
+# Answer: purpose of finally is to execute code at the end of try except. yes, it execute when an exception occurs.
+# 4. What is the difference between raise and except? (10 marks)
+# Answer: raise will raise an error while except will handle the error.
+# 5. Write a Python program that accepts two numbers and handles ValueError and ZeroDivisionError when performing division. (10 marks)
+# Answer:
+# num_1 = input("Enter number 1: ").strip()
+# num_2 = input("Enter number 2: ").strip()
+# try:
+#     num_1 = int(num_1)
+#     num_2 = int(num_2)
+#     result = num_1 / num_2
+#     print("Result: ", result)
+# except ValueError:
+#     print("Error: Enter valid numbers")
+# except ZeroDivisionError:
+#     print("Error: Cannot divide by zero.")
