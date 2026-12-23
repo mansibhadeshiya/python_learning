@@ -1,0 +1,68 @@
+Q1. FastAPI project architecture (10 marks)
+1. What is APIRouter?
+Ans: We can define router in specific python file & then include it in main.py to manage project structure.
+Ex: from fastapi import APIRouter
+router = APIRouter(
+    prefix="/expenses",
+    tags=["Expenses"]
+)
+in main.py: app.include_router(expenses.router)
+2. Why do we use separate router files?
+Ans: When your project grows, keeping every endpoint inside main.py becomes difficult. You can divide your project into separate route files.
+3. What is the purpose of include_router()?
+Ans: The use of include_router() is to include router in main.py file.
+include_router() connects the routes defined in a separate APIRouter to the main FastAPI application, making those endpoints available to clients.
+4. What are the benefits of modular project architecture?
+Ans: Easy to manage & understand the code, we can update code easily in modular architecture.
+
+Q2. Password security (10 marks)
+1. What is password hashing?
+Ans: "Hashing" means converting some content (a password in this case) into a sequence of bytes (just a string) that looks like gibberish.
+But you cannot convert from the gibberish back to the password.
+2. What is the difference between hashing and encryption?
+Ans: hashing is different from encryption. A password hash is not designed to be reversed, where encryption can be reversed.
+3. Why should we never store plain-text passwords?
+Ans: plain-text password can be stolen. That's why for the security reasons password should never be stored in plain-text.
+4. What is the purpose of verify()?
+Ans: verify is used to check user's given plain-text password with hashed_password stored in db.
+The verify() method checks the password against the stored hash, including its salt and hashing parameters.
+
+Q3. JWT authentication (10 marks)
+1. What is JWT?
+Ans: JWT stands for JSON Web Token. It allows a server to issue a signed token after successful login. The client sends that token with subsequent requests.
+2. What are the three parts of a JWT?
+Ans: header, payload and signature.
+A JWT is represented as header.payload.signature, each part Base64Url encoded and separated by dots.
+3. What is the purpose of an access token?
+Ans: The use of access token is to authenticate user. & allow only authenticated data to the user.
+4. What is token expiration?
+Ans: Token expiration is a security mechanism that gives authentication tokens a limited lifetime—such as 15 minutes or 24 hours—after which they automatically become invalid and must be renewed.
+5. What is the difference between authentication and authorization?
+Ans: Authentication: Verify user identity
+Authorization: Restrict users to their own records
+
+Q4. Database relationships (10 marks)
+1. What is a foreign key?
+Ans: Foreign keys: Connect users and expenses
+A foreign key is a column or group of columns that references a primary key in another table. It helps maintain referential integrity.
+2. What is the purpose of PRAGMA foreign_keys = ON?
+Ans: We can use this syntex to enable foreign keys on every SQLite connection.
+3. What is SQL JOIN?
+Ans: SQL JOIN: Retrieve related data
+JOIN combines rows from two or more tables based on a related column.
+4. Explain INNER JOIN and LEFT JOIN.
+Ans: INNER JOIN: Returns records with matching values in both tables.
+LEFT JOIN: Returns all records from the left table and matching records from the right table. Unmatched right-side values are NULL.
+5. Why do we connect expenses to users?
+Ans: Each expense stores the user_id of its owner. This allows us to retrieve expenses belonging to a particular user and enforce user-level access control after authentication.
+Q5. API security (10 marks)
+1. What is a protected API?
+Ans: with the use of protected API we can give access to only user's own data.
+2. What is the purpose of HTTP Bearer authentication?
+Ans: As name suggest it is useful for authentication. Client sends Bearer token & get only authorized data.
+3. Why should user_id come from the verified token?
+Ans: The user_id should come from the verified token because it ensures that the user is authenticated and authorized to access the resources.
+4. What is HTTP 401?
+Ans: Use HTTP 401 for missing or invalid authentication credentials or token.
+5. What is HTTP 403?
+Ans: Use HTTP 403 when an authenticated user lacks permission.

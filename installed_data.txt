@@ -1,0 +1,12 @@
+Important: Global vs virtual environment
+Installation	Command
+Global Python	"py -m pip install ""pwdlib[argon2]"""
+Virtual environment	"python -m pip install ""pwdlib[argon2]"""
+My recommendation: For your Python learning projects, use a virtual environment for each project. This prevents dependency conflicts between projects.
+
+python -m pip install requests
+python -m pip install fastapi uvicorn
+python -m pip install pwdlib[argon2]
+python -m pip install pyjwt "pwdlib[argon2]" python-multipart
+to run api:
+python -m uvicorn main:app --reload
